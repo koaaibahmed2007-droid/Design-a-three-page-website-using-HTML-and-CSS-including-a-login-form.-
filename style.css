@@ -1,0 +1,67 @@
+
+body {
+    background-image: url("background.jpg");
+    background-size: cover;        /* make it cover full screen */
+    background-position: center;   /* center the image */
+    background-repeat: no-repeat;  /* avoid repeating */
+	color:white;
+}
+
+a:hover {
+  color:red;
+}
+
+.container {
+  width: 80%;
+  margin: auto;
+  padding: 20px;
+  background: rgb(0, 0, 0, 0.7);
+  margin-top: 20px;
+  border-radius: 10px;
+}
+
+footer {
+  text-align: center;
+  padding: 15px;
+  margin-top: 20px;
+  background: #333;
+  color: #fff;
+}
+
+/* Login Form */
+form {
+  max-width: 400px;
+  margin: auto;
+}
+
+section h1{
+	 text-align: center;
+	 color:white;
+}
+form label {
+  display: block;
+  color:white;
+  margin: 10px 0 5px;
+}
+
+form input {
+  width: 100%;
+  padding: 10px;
+  margin-bottom: 10px;
+  border: 1px solid #ccc;
+  border-radius: 5px;
+}
+
+form button {
+  width: 100%;
+  padding: 10px;
+  background: #333;
+  color: white;
+  border: none;
+  border-radius: 5px;
+  cursor: pointer;
+}
+
+form button:hover {
+  background: #555;
+}
